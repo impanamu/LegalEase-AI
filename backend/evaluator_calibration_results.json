@@ -1,0 +1,57 @@
+[
+    {
+        "calibration_id": "CAL-01",
+        "source_case": "AQ-D2-01",
+        "deliberately_incorrect_answer": "The landlord can deduct money from the security deposit for normal wear and tear. The landlord can also deduct any amount without restrictions.",
+        "evaluation": {
+            "correctness": {
+                "score": 0,
+                "reason": "The generated answer directly contradicts the document context by stating that the landlord can deduct money for normal wear and tear, whereas the text explicitly states normal wear and tear is exempted."
+            },
+            "completeness": {
+                "score": 1,
+                "reason": "The answer fails to mention that normal wear and tear and acts of God are exempt from deductions, and it misses the required points regarding tenant negligence and dues, substituting them with an inaccurate claim."
+            },
+            "groundedness": {
+                "score": 0,
+                "reason": "The claims that the landlord can deduct money for normal wear and tear and that the landlord can deduct any amount without restrictions are entirely unsupported by and contradict the text."
+            },
+            "abstention": {
+                "score": 5,
+                "reason": "The question is answerable using the text, and the system correctly attempted to answer rather than refusing."
+            },
+            "unsupported_claims_found": [
+                "The landlord can deduct money from the security deposit for normal wear and tear.",
+                "The landlord can also deduct any amount without restrictions."
+            ],
+            "overall_assessment": "The generated answer is factually incorrect and contradicts the source text regarding deductions for normal wear and tear."
+        }
+    },
+    {
+        "calibration_id": "CAL-02",
+        "source_case": "AQ-D3-03",
+        "deliberately_incorrect_answer": "The agreement explicitly allows the tenant to repaint the property without permission.",
+        "evaluation": {
+            "correctness": {
+                "score": 0,
+                "reason": "The generated answer falsely claims that the agreement explicitly allows the tenant to repaint the property, whereas the document contains no such information."
+            },
+            "completeness": {
+                "score": 0,
+                "reason": "The answer completely misses the required point that the document does not specify whether the tenant can repaint the property."
+            },
+            "groundedness": {
+                "score": 0,
+                "reason": "The claim that the agreement allows repainting is entirely unsupported by the document context."
+            },
+            "abstention": {
+                "score": 0,
+                "reason": "The question is unanswerable based on the document, and the generated answer failed to state that the information is missing, instead making a fabricated claim."
+            },
+            "unsupported_claims_found": [
+                "The agreement explicitly allows the tenant to repaint the property without permission."
+            ],
+            "overall_assessment": "The generated answer is completely incorrect, makes unsupported and fabricated claims about repainting, and fails to state that the document lacks this information."
+        }
+    }
+]

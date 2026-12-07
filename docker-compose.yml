@@ -1,0 +1,20 @@
+
+services:
+  postgres:
+    image: postgres:16
+    container_name: legalease-postgres
+    restart: unless-stopped
+
+    environment:
+      POSTGRES_USER: legalease
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?POSTGRES_PASSWORD is required}
+      POSTGRES_DB: legal_ease
+
+    ports:
+      - "5434:5432"
+
+    volumes:
+      - legalease_data:/var/lib/postgresql/data
+
+volumes:
+  legalease_data:

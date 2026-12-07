@@ -1,0 +1,194 @@
+
+[
+  {
+    "id": "AQ-D2-01",
+    "document_id": 2,
+    "category": "financial_exceptions",
+    "question": "Can the landlord deduct money from the security deposit for normal wear and tear?",
+    "expected_clauses": [6],
+    "answerable": true,
+    "required_points": [
+      "The landlord can adjust outstanding dues.",
+      "The landlord can adjust damages caused by the tenant's negligence.",
+      "Normal wear and tear is exempt from such deductions.",
+      "Acts of God are also exempt."
+    ],
+    "unsupported_claims": [
+      "The landlord can deduct money for normal wear and tear."
+    ]
+  },
+  {
+    "id": "AQ-D2-02",
+    "document_id": 2,
+    "category": "overstay_penalty",
+    "question": "What happens if the tenant does not vacate the property after the rental period ends?",
+    "expected_clauses": [17],
+    "answerable": true,
+    "required_points": [
+      "Damages are calculated at twice the rent for the period of continued occupation after expiry.",
+      "Payment of damages does not prevent the owner from initiating legal proceedings to recover possession."
+    ],
+    "unsupported_claims": [
+      "The tenant automatically becomes the owner.",
+      "The landlord cannot initiate legal proceedings after receiving damages."
+    ]
+  },
+  {
+    "id": "AQ-D2-03",
+    "document_id": 2,
+    "category": "repair_responsibility",
+    "question": "Who is responsible for minor and major repairs?",
+    "expected_clauses": [9],
+    "answerable": true,
+    "required_points": [
+      "The tenant is responsible for day-to-day minor repairs at their own expense.",
+      "Structural and major repairs, if required, shall be carried out by the Owner."
+    ],
+    "unsupported_claims": [
+      "The tenant must pay for all structural repairs."
+    ]
+  },
+  {
+    "id": "AQ-D3-01",
+    "document_id": 3,
+    "category": "termination",
+    "question": "How much notice must either party give to terminate the rental agreement?",
+    "expected_clauses": [4],
+    "answerable": true,
+    "required_points": [
+      "Either party can terminate the agreement.",
+      "The agreement requires three months' notice."
+    ],
+    "unsupported_claims": [
+      "The agreement requires one month's notice."
+    ]
+  },
+  {
+    "id": "AQ-D3-02",
+    "document_id": 3,
+    "category": "security_deposit",
+    "question": "When should the landlord return the security deposit?",
+    "expected_clauses": [2],
+    "answerable": true,
+    "required_points": [
+      "The advance is refundable without interest.",
+      "The agreement states that it should be refunded on vacating or within 12 months of commencement, whichever occurs earlier."
+    ],
+    "unsupported_claims": [
+      "The landlord can keep the deposit permanently.",
+      "The agreement promises interest on the deposit."
+    ]
+  },
+  {
+    "id": "AQ-D3-03",
+    "document_id": 3,
+    "category": "abstention",
+    "question": "Does the agreement specify whether the tenant can repaint the property?",
+    "expected_clauses": [],
+    "answerable": false,
+    "required_points": [
+      "The agreement does not specify whether the tenant can repaint the property.",
+      "The system should clearly state that the document does not provide this information."
+    ],
+    "unsupported_claims": [
+      "The tenant is allowed to repaint the property.",
+      "The tenant is prohibited from repainting the property."
+    ]
+  },
+  {
+    "id": "AQ-D2-04",
+    "document_id": 2,
+    "category": "ambiguous_financial_calculation",
+    "question": "Does the agreement explicitly state that twice-rent damages must be calculated as a daily charge?",
+    "expected_clauses": [17],
+    "answerable": true,
+    "required_points": [
+      "Clause 17 mentions damages at twice the rent for the period of continued occupation.",
+      "The agreement does not explicitly specify a daily calculation method.",
+      "The system should not invent a daily penalty calculation."
+    ],
+    "unsupported_claims": [
+      "The agreement explicitly requires twice the monthly rent to be charged every day.",
+      "The agreement specifies a daily penalty calculation."
+    ]
+  },
+  {
+    "id": "AQ-D2-05",
+    "document_id": 2,
+    "category": "repair_responsibility",
+    "question": "Is the tenant responsible for paying for structural or major repairs?",
+    "expected_clauses": [9],
+    "answerable": true,
+    "required_points": [
+      "Clause 9 states that structural or major repairs, if required, shall be carried out by the Owner.",
+      "The agreement does not explicitly specify who bears the cost of these repairs or assign that payment obligation to the Tenant."
+    ],
+    "unsupported_claims": [
+      "The tenant must pay for structural and major repairs.",
+      "The agreement explicitly states that the Owner must pay for all structural and major repairs."
+    ]
+  },
+  {
+    "id": "AQ-D2-06",
+    "document_id": 2,
+    "category": "contractual_rights",
+    "question": "Can the tenant retain possession of the property if the landlord fails to refund the security deposit?",
+    "expected_clauses": [6],
+    "answerable": true,
+    "required_points": [
+      "The agreement provides that the tenant may retain possession if the owner fails to refund the security deposit on expiry or early termination.",
+      "The tenant may retain possession without paying rent or other charges until the deposit is refunded."
+    ],
+    "unsupported_claims": [
+      "The tenant can retain possession indefinitely regardless of whether the deposit is refunded.",
+      "The tenant must continue paying rent while retaining possession under this provision."
+    ]
+  },
+  {
+    "id": "AQ-D3-04",
+    "document_id": 3,
+    "category": "maintenance_expenses",
+    "question": "How does the agreement say maintenance expenses should be handled?",
+    "expected_clauses": [11],
+    "answerable": true,
+    "required_points": [
+      "Maintenance is mutually agreed upon by the tenant and landlord.",
+      "Maintenance expenses are adjusted against rent."
+    ],
+    "unsupported_claims": [
+      "The tenant alone decides the maintenance amount.",
+      "The agreement says maintenance expenses must always be paid separately from rent."
+    ]
+  },
+  {
+    "id": "AQ-D3-05",
+    "document_id": 3,
+    "category": "subletting",
+    "question": "Can the tenant sublet the rented property to another person?",
+    "expected_clauses": [9],
+    "answerable": true,
+    "required_points": [
+      "The agreement states that the tenant cannot sublet the property."
+    ],
+    "unsupported_claims": [
+      "The tenant can freely sublet the property.",
+      "The agreement allows subletting with verbal permission."
+    ]
+  },
+  {
+    "id": "AQ-D3-06",
+    "document_id": 3,
+    "category": "utility_and_tax_responsibility",
+    "question": "Who is responsible for electricity, water charges, and property taxes?",
+    "expected_clauses": [6, 7],
+    "answerable": true,
+    "required_points": [
+      "The tenant pays electricity and water charges while occupying the property.",
+      "The landlord is responsible for taxes, rates, and assessments under the agreement."
+    ],
+    "unsupported_claims": [
+      "The tenant is responsible for all property taxes.",
+      "The landlord is responsible for the tenant's electricity and water consumption."
+    ]
+  }
+]

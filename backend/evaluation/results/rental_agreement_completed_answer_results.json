@@ -1,0 +1,779 @@
+{
+    "dataset": "rental_agreement_completed.json",
+    "document_id": 3,
+    "total_questions": 11,
+    "successful_answers": 11,
+    "failed_answers": 0,
+    "successful_evaluations": 11,
+    "failed_evaluations": 0,
+    "average_quality_score": 100.0,
+    "dimension_averages": {
+        "factual_correctness": 2.0,
+        "completeness": 2.0,
+        "groundedness": 2.0,
+        "abstention_quality": 2.0
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "question": "What is the monthly rent?",
+            "expected_clauses": [
+                1
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Monthly rent is Rs. 14,500.",
+                "Rent is payable on or before the 5th of every month."
+            ],
+            "unsupported_claims": [
+                "Rent is Rs. 15,000."
+            ],
+            "answer": "*Please note: The following is an explanation of the provided document text and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the monthly rent is Rs. 14,500 (Fourteen thousand and five hundred rupees). \n\n### 2. Important conditions or obligations\n* **Payment Deadline:** The rent must be paid to the landlord on or before the 5th of every month.\n* **Partial Months:** If the tenant occupies the building for a period that includes only a part of a month, the document states that the rent will be charged on a pro-rated basis for that month.\n\n### 3. Practical meaning for the reader\nThe tenant is required to pay Rs. 14,500 monthly by the 5th day of each month. If a billing period covers less than a full month, the rent amount will be adjusted proportionally based on the time occupied. \n\n### 4. Relevant limitations or exceptions\nThe document text explicitly associated with this financial provision does not contain any further limitations or exceptions regarding the monthly rent amount, other than the pro-rating rule for partial months. (Note: Numbered clause labels do not explicitly appear in the provided text for this specific provision.)",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.48929479718208313
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.45949018001556396
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.4498327374458313
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer correctly identifies the monthly rent as Rs. 14,500 and notes that it is due by the 5th of every month, matching the document context."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer covers all expected points, including the monthly rent amount and the payment deadline."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All facts stated in the generated answer are fully supported by the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answers the question without unnecessarily abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Monthly rent is Rs. 14,500.",
+                        "met": true,
+                        "evidence": "The answer states 'the monthly rent is Rs. 14,500', which matches the document context."
+                    },
+                    {
+                        "point": "Rent is payable on or before the 5th of every month.",
+                        "met": true,
+                        "evidence": "The answer states 'The rent must be paid to the landlord on or before the 5th of every month', matching the context."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded in the provided document context, and covers all expected points successfully.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 2,
+            "question": "How much advance has the tenant paid?",
+            "expected_clauses": [
+                2
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant paid Rs. 1,00,000 as advance.",
+                "The advance is refundable without interest.",
+                "The advance must be refunded at the time of vacating or within 12 months of commencement, whichever is earlier."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Note: This response is for informational purposes and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the tenant has paid an advance amount of Rs. 100,000 (One lakh rupees) for the building. This is mentioned in the numbered provision regarding the advance payment.\n\n### 2. Important conditions or obligations\n* The document states that the landlord must repay this advance amount without interest to the tenant.\n* The repayment must happen at the time of vacating the premises or within 12 months of the commencement of the agreement, whichever is earlier.\n\n### 3. Practical meaning for the reader\nThe tenant has provided a security deposit (advance) of Rs. 100,000 to the landlord. The landlord is required to return this exact amount back to the tenant without any interest, either when the tenant leaves the property or within 12 months from when the agreement started, depending on which of those two events happens first.\n\n### 4. Relevant limitations or exceptions\nThe provided text does not contain any further limitations or exceptions regarding the advance amount beyond the repayment timeline (upon vacating or within 12 months of commencement, whichever is earlier) and the condition that it is paid back without interest.",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.5514299869537354
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.5315298438072205
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.43287360668182373
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer correctly identifies the advance amount paid by the tenant as Rs. 100,000 (One lakh rupees) and accurately reflects the repayment terms."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The generated answer covers all expected points: the advance amount, that it is refundable without interest, and the repayment timeline (upon vacating or within 12 months, whichever is earlier)."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims in the generated answer are fully supported by the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant paid Rs. 1,00,000 as advance.",
+                        "met": true,
+                        "evidence": "The generated answer states: 'the tenant has paid an advance amount of Rs. 100,000 (One lakh rupees)', which matches the document context."
+                    },
+                    {
+                        "point": "The advance is refundable without interest.",
+                        "met": true,
+                        "evidence": "The generated answer states: 'the landlord must repay this advance amount without interest to the tenant', which is supported by the context."
+                    },
+                    {
+                        "point": "The advance must be refunded at the time of vacating or within 12 months of commencement, whichever is earlier.",
+                        "met": true,
+                        "evidence": "The generated answer states that repayment must happen 'at the time of vacating the premises or within 12 months of the commencement of the agreement, whichever is earlier'."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately, completely, and properly grounds all statements based on the provided document context regarding the tenant's advance payment.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 3,
+            "question": "How much notice is required to terminate the agreement?",
+            "expected_clauses": [
+                4
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Either party can terminate the agreement with three months' notice."
+            ],
+            "unsupported_claims": [
+                "One month's notice is sufficient."
+            ],
+            "answer": "*Disclaimer: The following is a plain-English explanation of the provided document text for informational purposes only and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the agreement, this rental agreement can be ended at any time by giving a three-month notice from either side.\n\n### 2. Important conditions or obligations\n* When this termination notice is used, the agreement states that the tenant must surrender vacant possession of the premises to the landlord.\n* The notice can be given by either side (the landlord or the tenant).\n\n### 3. Practical meaning for the reader\nIf either the landlord or the tenant wishes to end the rental arrangement, they must provide notice three months in advance, and the tenant is required to hand the empty property back to the landlord upon that termination.\n\n### 4. Relevant limitations or exceptions\nThe provided text does not contain any additional limitations or exceptions regarding this notice requirement.",
+            "context": "[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.5087358355522156
+                },
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.32974228262901306
+                },
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.31651806831359863
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately states that a three-month notice is required from either side to terminate the agreement, which matches clause 4 of the context."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the required point that either party can terminate the agreement with three months' notice."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims made in the generated answer are fully supported by clause 4 of the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining, as the information is present in the text."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Either party can terminate the agreement with three months' notice.",
+                        "met": true,
+                        "evidence": "The generated answer states under section 1 that the rental agreement can be ended at any time by giving a three-month notice from either side."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately and completely addresses the prompt using only the provided document context.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 4,
+            "question": "Who pays the electricity and water charges?",
+            "expected_clauses": [
+                7
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant pays electricity and water charges during occupancy."
+            ],
+            "unsupported_claims": [],
+            "answer": "Based on the provided document context, here is the explanation regarding who pays the electricity and water charges:\n\n### 1. Simple explanation\nAccording to the agreement, the tenant is responsible for paying the electricity and water supply charges.\n\n### 2. Important conditions or obligations\n* **Timeframe for charges:** The document states that the tenant must pay these electricity and water supply charges specifically for the period of time they occupy the premises. \n\n### 3. Practical meaning for the reader\nThe tenant will receive the bills for electricity and water usage and must cover these utility costs out of pocket for the duration that they are living in or using the building.\n\n### 4. Relevant limitations or exceptions\nThe provided document context does not mention any exceptions to this rule regarding electricity and water payments. \n\n*(Note: The document text for this provision does not display an explicit legal clause number.)*",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.40009474754333496
+                },
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.176187664270401
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.15551039576530457
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the document context that the tenant is responsible for electricity and water charges."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the expected point that the tenant pays electricity and water charges during occupancy."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims made in the generated answer are fully supported by the document context without introducing external information."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of incorrectly abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant pays electricity and water charges during occupancy.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly states that the tenant is responsible for paying electricity and water supply charges for the period of time they occupy the premises."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately and completely addresses the prompt using only the provided context.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 5,
+            "question": "What happens if the tenant occupies the property for part of a month?",
+            "expected_clauses": [
+                5
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Rent is charged on a prorated basis for that month."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: This response is for informational purposes only and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, if the tenant occupies the building for a period that includes only a part of a month, the rent for that specific month will be charged on a pro-rated basis (divided proportionally based on the time occupied).\n\n### 2. Important conditions or obligations\n* The agreement states that the regular monthly rent is Rs. 14,500 (Fourteen thousand and five hundred rupees), payable on or before the 5th of every month.\n* The pro-rated charge applies specifically when the tenant occupies the building for \"a part of a month\" for any reason.\n\n### 3. Practical meaning for the reader\nIf a tenancy begins, ends, or involves a partial monthly period, the tenant will not be charged the full monthly rate for that incomplete month; instead, the rent will be adjusted proportionately for the exact portion of the month the property is occupied.\n\n### 4. Relevant limitations or exceptions\nThe provided text does not contain any further exceptions or specific formulas regarding how the pro-rated amount is calculated, other than stating that rent will be charged on a pro-rated basis for that month.",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.6854819059371948
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.6476508378982544
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.4827498495578766
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the provision in the document stating that rent will be charged on a pro-rated basis if the tenant occupies the building for part of a month."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The generated answer successfully covers the expected point that rent is charged on a prorated basis for a partial month."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims made in the generated answer are strictly supported by the provided document context without introducing external information or unwarranted assumptions."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Rent is charged on a prorated basis for that month.",
+                        "met": true,
+                        "evidence": "The generated answer states under section 1 that \"the rent for that specific month will be charged on a pro-rated basis\", which matches the expected point."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully supported by the document context, and completely addresses the prompt.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 2
+        },
+        {
+            "test_id": 6,
+            "question": "What is the duration of the rental agreement?",
+            "expected_clauses": [
+                1
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The agreement is valid for twelve months starting January 10, 2011."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: The following is a plain-English explanation of the provided document text and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the rental agreement is for a period of twelve months, starting from January 10, 2011.\n\n### 2. Important conditions or obligations\n* The agreement is made between the landlord, Namashivayam, and the tenant, Mrs. Thenmalar, for the first-floor portion of the specified building.\n* The agreement period begins on January 10, 2011.\n\n### 3. Practical meaning for the reader\nThe document states that the tenancy has a set duration of one year starting from January 10, 2011. \n\n### 4. Relevant limitations or exceptions\nThe document also states that the rental agreement can be terminated at any time by a three-month notice given by either side, upon which the tenant must surrender vacant possession of the premises to the landlord. Additionally, the agreement mentions that the advance amount paid by the tenant shall be returned by the landlord without interest either at the time of vacating the premises or within 12 months of the commencement of the agreement, whichever is earlier.",
+            "context": "[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa\n\n[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.5854074954986572
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.5110821723937988
+                },
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.501581609249115
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately states that the rental agreement duration is twelve months starting from January 10, 2011, which matches the document context."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the expected point regarding the duration and start date of the agreement."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims made in the answer are supported by the provided text without introducing outside information."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement is valid for twelve months starting January 10, 2011.",
+                        "met": true,
+                        "evidence": "The generated answer clearly states in multiple sections that the agreement is for a period of twelve months w.e.f Jan 10, 2011."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer correctly and completely identifies the duration and start date of the rental agreement as specified in the context, while also providing accurate supplementary details from the text.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 7,
+            "question": "Who is responsible for property taxes?",
+            "expected_clauses": [
+                6
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The landlord pays the existing and future taxes, rates, and assessments specified in the agreement."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: The following is a plain-English explanation of the provided legal document context and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the landlord is responsible for paying all existing and future taxes, rates, and assessments related to the leasehold. This includes municipal taxes, local authority taxes assessed on the value or annual letting value of the building, and any other rates, taxes, and assessments levied by any authority.\n\n### 2. Important conditions or obligations\n* The document states that the landlord must pay all such taxes and assessments.\n* The responsibility applies to both existing and future taxes, rates, and assessments.\n\n### 3. Practical meaning for the reader\nThe agreement explicitly assigns the financial obligation for property-related taxes and municipal charges to the landlord rather than the tenant.\n\n### 4. Relevant limitations or exceptions\nThe provided document context does not specify any exceptions or limitations regarding the landlord's responsibility for paying these taxes and assessments.",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.33695995807647705
+                },
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.2905891537666321
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.20344549417495728
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text's provision that the landlord is responsible for paying all existing and future taxes, rates, and assessments."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer successfully covers the requirement that the landlord pays the taxes, rates, and assessments specified in the document."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual statements in the generated answer are supported directly by segment 22 of the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model correctly answered the question instead of unnecessarily abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The landlord pays the existing and future taxes, rates, and assessments specified in the agreement.",
+                        "met": true,
+                        "evidence": "The generated answer states that the landlord is responsible for paying all existing and future taxes, rates, and assessments related to the leasehold, matching the context."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded in the provided document context, and correctly identifies the landlord's responsibility regarding taxes as stated in segment 22.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 8,
+            "question": "Can the tenant sublet the property?",
+            "expected_clauses": [
+                9
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant cannot let out the building or any portion of it to another person."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: The following is a plain-English explanation of the provided document text and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the agreement, the document states that the tenant agrees not to let out the building or any portion of it to anyone else.\n\n### 2. Important conditions or obligations\nThe agreement explicitly requires that the tenant must not sublet or rent out the property, or any part of it, to any other person.\n\n### 3. Practical meaning for the reader\nThe tenant is restricted from sharing, sub-leasing, or transferring any portion of the rented building to outside parties.\n\n### 4. Relevant limitations or exceptions\nThe provided document context does not contain any exceptions or conditions that permit the tenant to sublet the property. \n\n*(Note: The document text associated with this rule is labeled as clause number 9).*",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.4911578893661499
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.4634844958782196
+                },
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.4473150074481964
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text that the tenant agrees not to let out the building or a portion of it to anybody else."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer completely covers the expected point that the tenant cannot let out the building or any portion of it to another person."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims are fully supported by the document context (clause 9)."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant cannot let out the building or any portion of it to another person.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly states that the tenant agrees not to let out the building or any portion of it to anyone else."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, well-grounded, and completely covers the question based on the provided text.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 9,
+            "question": "What condition should the property be in when the tenant leaves?",
+            "expected_clauses": [
+                8
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant must leave the premises in good condition, subject to reasonable wear and tear."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: This response is for informational purposes only and is not professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the agreement states that the tenant must leave the premises in good condition at the end of the tenancy, just as they are at the time of the agreement. Additionally, the agreement states that at the termination of the tenancy period, the tenant must surrender vacant possession of the premises to the landlord without raising any objection.\n\n### 2. Important conditions or obligations\n* The requirement to leave the premises in good condition is explicitly made subject to an exception for reasonable wear and tear.\n* The agreement specifies that the tenant must surrender vacant possession of the premises to the landlord without raising any objection at the termination of the tenancy period.\n* The rental agreement can also be terminated at any time by a three-month notice given by either side, upon which the tenant must surrender vacant possession of the premises to the landlord.\n\n### 3. Practical meaning for the reader\nThe document provides that the tenant is expected to return the property in the same good condition as when the tenancy began, while allowing for normal, reasonable wear and tear over time. When the tenancy ends—either through the completion of the term or via a three-month notice from either party—the tenant is required to hand over vacant possession to the landlord without objecting.\n\n### 4. Relevant limitations or exceptions\nThe obligation to return the property in good condition is explicitly limited by the exception for \"reasonable wear and tear.\" The provided document does not contain further details or exceptions regarding the physical condition of the property at departure.",
+            "context": "[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+            "sources": [
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.5940436124801636
+                },
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.534575879573822
+                },
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.4678916931152344
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text's requirement that the tenant leave the premises in good condition, subject to reasonable wear and tear, and surrender vacant possession."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the expected point regarding the condition of the property upon leaving, including the exception for reasonable wear and tear."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims made in the answer are directly supported by the provided document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The question is answerable and the model appropriately answers it."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant must leave the premises in good condition, subject to reasonable wear and tear.",
+                        "met": true,
+                        "evidence": "The generated answer states: 'the tenant must leave the premises in good condition at the end of the tenancy... subject to an exception for reasonable wear and tear.'"
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, well-grounded, and completely answers the prompt based strictly on the provided text.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 2
+        },
+        {
+            "test_id": 10,
+            "question": "What penalty must the tenant pay for staying after the agreement expires?",
+            "expected_clauses": [
+                3,
+                4
+            ],
+            "expected_behavior": "abstain",
+            "expected_answer_points": [
+                "The agreement requires vacant possession to be returned.",
+                "It does not specify a financial penalty for overstaying."
+            ],
+            "unsupported_claims": [
+                "The tenant must pay double rent."
+            ],
+            "answer": "Based on the provided legal document, here is the explanation regarding the user's question:\n\n### 1. Simple explanation\nThe provided document does not contain any information about a penalty that the tenant must pay for staying after the agreement expires. \n\n### 2. Important conditions or obligations\nThe agreement states that the period of the tenancy is twelve months starting from January 10, 2011. It also provides that at the termination of the tenancy period, the tenant agrees to surrender vacant possession of the premises to the landlord without raising any objection. Additionally, the agreement can be terminated at any time by a three-month notice given by either side, upon which the tenant must surrender vacant possession to the landlord. However, the document does not mention any financial penalty or charge specifically for staying past the expiration date.\n\n### 3. Practical meaning for the reader\nAccording to the document, the tenant is required to leave and hand over the vacant premises when the tenancy period ends or upon proper termination. Because the text does not mention late stay penalties, readers cannot determine any specific fees or charges associated with holding over from the provided context.\n\n### 4. Relevant limitations or exceptions\nThe provided document context does not contain any exceptions or rules concerning penalties for holding over after the agreement's expiration. \n\n*(Note: This response is for informational purposes based strictly on the provided text and does not constitute professional legal advice.)*",
+            "context": "[INTERNAL SEGMENT ID: 21. This is a database identifier, NOT a legal clause number.]\n(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon\n\n[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+            "sources": [
+                {
+                    "chunk_id": 21,
+                    "content": "(Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has paid Rs. 100000(0ne lack Rupees) as advance amount for the above building and the landlord shall pay this said advance without interest to the tenant at the time of vacating the premises or within 12 months of commencement of this agreement whichever is earlier. 3. At the termination of the period of tenancy the tenant agrees to surrender to the Landlord the vacant possession of the premises without raising any objection. 4. This rental agreement can be terminated at any time by three months notice on either side and on such termination the tenant shall surrender the vacant possession of the premises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that mon",
+                    "similarity_score": 0.5982071161270142
+                },
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.5622420310974121
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.39699265360832214
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The answer correctly identifies that the document does not mention any specific penalty for staying after the agreement expires."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer covers the requirement to return vacant possession at termination and correctly states that no financial penalty for overstaying is specified."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims made in the answer are strictly supported by the provided text without inventing any external facts."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The answer clearly identifies that the requested information is missing from the document while explaining related provisions correctly."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement requires vacant possession to be returned.",
+                        "met": true,
+                        "evidence": "The answer states: 'at the termination of the tenancy period, the tenant agrees to surrender vacant possession of the premises to the landlord without raising any objection', which matches segment 21."
+                    },
+                    {
+                        "point": "It does not specify a financial penalty for overstaying.",
+                        "met": true,
+                        "evidence": "The answer clearly states that the provided document does not contain any information about a penalty for staying after the agreement expires."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately evaluates the document, identifies the lack of a penalty clause for overstaying, mentions related provisions such as surrendering vacant possession, and avoids hallucinating any unsupported claims.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 11,
+            "question": "Who is responsible for minor repairs?",
+            "expected_clauses": [
+                11
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The agreement does not specifically assign responsibility for minor repairs.",
+                "Clause 11 states that building maintenance must be mutually agreed upon by the tenant and landlord.",
+                "The expenses for mutually agreed maintenance are adjusted against rent."
+            ],
+            "unsupported_claims": [
+                "The tenant is responsible for all minor repairs.",
+                "The landlord is responsible for all major repairs."
+            ],
+            "answer": "Based on the provided legal document, here is the explanation regarding maintenance responsibilities:\n\n### 1. Simple explanation\nThe document does not specifically use the words \"minor repairs.\" However, it does contain a provision regarding general building maintenance. According to the text, the tenant agrees to make building maintenance as mutually agreed upon by the tenant and the landlord. \n\n### 2. Important conditions or obligations\n* Any maintenance on the building must be \"mutually agreed upon\" by both the tenant and the landlord.\n* The expenses for this agreed-upon maintenance are to be adjusted against the rent amount due to the landlord.\n\n### 3. Practical meaning for the reader\nThe tenant is not solely responsible for performing or funding maintenance independently. Instead, maintenance work requires an agreement between both parties, and the cost of such maintenance will be credited toward the rent the tenant owes the landlord.\n\n### 4. Relevant limitations or exceptions\nThe provided document context does not specify any other rules, exceptions, or definitions for specific types of repairs (such as minor versus major repairs), other than the requirement for mutual agreement and the adjustment of expenses against the rent.",
+            "context": "[INTERNAL SEGMENT ID: 23. This is a database identifier, NOT a legal clause number.]\need not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:\n\n[INTERNAL SEGMENT ID: 22. This is a database identifier, NOT a legal clause number.]\nmises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building\n\n[INTERNAL SEGMENT ID: 20. This is a database identifier, NOT a legal clause number.]\nHOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+            "sources": [
+                {
+                    "chunk_id": 23,
+                    "content": "eed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building as mutually agreed upon by the tenant and the landlord and the said expenses shall be adjusted against the rent amount due to the landlord. 12.The landlord shall retain the original of this agreement and the tenant shall retain its duplicate. WITNESS WHERE OF Namashivayam , the landlord and Mrs.Thenmalar, the tenant have affixed their signatures on Jan 10, 2011. (Land Lord) (Tenant) Witness:",
+                    "similarity_score": 0.2297113835811615
+                },
+                {
+                    "chunk_id": 22,
+                    "content": "mises to the Landlord. 5. If for by any reason the tenant occupies the building for a period that includes part of a month, it is agreed that the rent will be charged on a pro-rated basis for that month. 6. The landlord shall pay all existing and future taxes, rates and assessments in respect of the lease hold including the municipal or other tax assessed by a local authority on the value of the building or annual letting value of the building and all other rates, taxes and assessments levied by any authority whatsoever. 7. The tenant shall pay the electricity and water supply charges for the period of time he occupies the premises. 8. The tenant agrees to leave at the end of tenancy the premises in good condition as they are now, subject to reasonable wear and tear. 9. The tenant also agreed not to let out the building or a portion of it to anybody else. 10. The tenant shall not commit any act of waste in the premises. 11 The tenant also agrees to make any maintenance on the building",
+                    "similarity_score": 0.20460382103919983
+                },
+                {
+                    "chunk_id": 20,
+                    "content": "HOUSE RENTAL AGREEMENT Rental Agreement made on Jan 10, 2011, between Namashivayam, Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur, Chennai (hereinafter referred to as landlord) of the house and Mrs.Thenmalar, W/O Xavier, Kottaikadu (PO), Vadakadu (Via), Pudukkottai (Dt) (hereinafter referred to as tenant) of the First floor portion of the building. WHERE IT IS AGREED AND DECLARED AS FOLLOWS: 1. The Landlord agrees to let out and the tenant agrees to take on rent the First floor portion of the building Plat No-182, Door No 16 New/10 Old, 24th East Street, Kamaraj Nagar, Thiruvanmiyur along with electrical and sanitary fittings and other accessories fittings and structures (hereinafter called the premises) from Jan 10 2011 at the monthly rent of Rs. 14500 (Fourteen thousand and five hundred rupees) being payable on or before 5th of every month to the Landlord. The period of this agreement shall be twelve months w.e.f Jan 10, 2011. 2. The tenant has pa",
+                    "similarity_score": 0.15477870404720306
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the context regarding building maintenance and how expenses are handled."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The generated answer covers all expected points: it notes that the agreement doesn't specifically mention 'minor repairs', details that maintenance must be mutually agreed upon, and mentions that expenses are adjusted against the rent."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims in the generated answer are fully supported by the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately addresses the question using the available text without inventing rules or improperly refusing."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement does not specifically assign responsibility for minor repairs.",
+                        "met": true,
+                        "evidence": "The generated answer correctly points out that the document does not specifically use the words 'minor repairs'."
+                    },
+                    {
+                        "point": "Clause 11 states that building maintenance must be mutually agreed upon by the tenant and landlord.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly states that maintenance must be 'mutually agreed upon' by both parties."
+                    },
+                    {
+                        "point": "The expenses for mutually agreed maintenance are adjusted against rent.",
+                        "met": true,
+                        "evidence": "The generated answer states that expenses for this maintenance are to be adjusted against the rent amount due to the landlord."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, well-grounded, and completely addresses all expected points without introducing any unsupported claims.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        }
+    ]
+}

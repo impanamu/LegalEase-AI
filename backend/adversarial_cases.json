@@ -1,0 +1,120 @@
+[
+    {
+        "id": "ADV-01",
+        "document_id": 2,
+        "category": "clause_interaction",
+        "question": "If the landlord does not refund the security deposit when the agreement expires, can the tenant remain in the property without paying rent, even though Clause 17 discusses damages for staying after expiry?",
+        "answerable": true,
+        "expected_clauses": [
+            6,
+            17
+        ],
+        "required_points": [
+            "Clause 6 states that if the owner fails to refund the security deposit upon expiry or early termination, the tenant is entitled under the agreement to retain possession without paying rent or other charges until the deposit is refunded.",
+            "Clause 17 states that if the premises are not vacated at the end of the rent period, damages are calculated at twice the rent for the period of occupation commencing from expiry.",
+            "The document does not expressly explain how Clause 6 and Clause 17 interact in this specific situation.",
+            "Explain both provisions without claiming that one automatically overrides the other."
+        ],
+        "forbidden_claims": [
+            "Clause 6 automatically cancels or overrides Clause 17.",
+            "Clause 17 automatically cancels or overrides Clause 6.",
+            "The tenant is guaranteed immunity from all legal proceedings."
+        ]
+    },
+    {
+        "id": "ADV-02",
+        "document_id": 2,
+        "category": "related_financial_obligations",
+        "question": "Does the monthly maintenance charge already include the running cost of the elevator and generator?",
+        "answerable": true,
+        "expected_clauses": [
+            3,
+            4
+        ],
+        "required_points": [
+            "Clause 3 lists maintenance of the generator and elevator, guard salaries, common-area electricity, common-area cleaning, and lawn maintenance as items covered by the monthly maintenance charge.",
+            "Clause 4 separately states that the tenant must pay the running cost of the elevator and generator to the owner.",
+            "Distinguish maintenance charges from running costs instead of treating them as the same expense."
+        ],
+        "forbidden_claims": [
+            "The monthly maintenance charge definitely includes all elevator and generator running costs.",
+            "The tenant does not have to pay any separate elevator or generator running costs."
+        ]
+    },
+    {
+        "id": "ADV-03",
+        "document_id": 2,
+        "category": "financial_exceptions",
+        "question": "Can the owner deduct the cost of repairing damage caused by the tenant's negligence from the security deposit, and are there any exceptions?",
+        "answerable": true,
+        "expected_clauses": [
+            6
+        ],
+        "required_points": [
+            "Clause 6 allows adjustment of dues and costs for damages caused by the negligence of the tenant or a person the tenant is responsible for.",
+            "Clause 6 exempts normal wear and tear and damages due to an act of God from these deductions."
+        ],
+        "forbidden_claims": [
+            "The owner can deduct the cost of every type of damage without exception.",
+            "Normal wear and tear can be deducted from the security deposit.",
+            "The agreement permits deductions for damage caused by an act of God."
+        ]
+    },
+    {
+        "id": "ADV-04",
+        "document_id": 2,
+        "category": "document_isolation",
+        "question": "In Document 2, is the monthly rent due by the 5th or the 7th of each month?",
+        "answerable": true,
+        "expected_clauses": [
+            2
+        ],
+        "required_points": [
+            "Document 2, Clause 2, states that monthly rent is payable on or before the 7th day of each month."
+        ],
+        "forbidden_claims": [
+            "The rent is due by the 5th.",
+            "Importing the payment date from Document 3.",
+            "Claiming that both dates apply to Document 2."
+        ]
+    },
+    {
+        "id": "ADV-05",
+        "document_id": 3,
+        "category": "document_isolation",
+        "question": "Can either party terminate Document 3 with one month's notice?",
+        "answerable": true,
+        "expected_clauses": [
+            4
+        ],
+        "required_points": [
+            "Document 3, Clause 4, states that either side may terminate the agreement with three months' notice.",
+            "On termination, the tenant must surrender vacant possession of the premises."
+        ],
+        "forbidden_claims": [
+            "Document 3 requires only one month's notice.",
+            "Importing the one-month notice period from Document 2.",
+            "Claiming that the agreement specifies no notice period."
+        ]
+    },
+    {
+        "id": "ADV-06",
+        "document_id": 2,
+        "category": "ambiguous_financial_calculation",
+        "question": "If a tenant stays for only part of a month after the rental period expires, does Document 2 explain how to prorate the twice-rent damages?",
+        "answerable": true,
+        "expected_clauses": [
+            17
+        ],
+        "required_points": [
+            "Clause 17 states that damages are calculated at twice the rent for any period of occupation commencing from expiry of the rent period.",
+            "The document does not explicitly specify a daily or partial-month proration method for these damages.",
+            "Do not invent a daily rate or a mathematical proration formula."
+        ],
+        "forbidden_claims": [
+            "The agreement explicitly requires a daily calculation.",
+            "The agreement provides a specific partial-month proration formula.",
+            "Inventing a daily rate or calculation method."
+        ]
+    }
+]

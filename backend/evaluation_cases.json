@@ -1,0 +1,143 @@
+
+[
+  {
+    "id": "D2-Q01",
+    "document_id": 2,
+    "question": "Who is responsible for minor repairs?",
+    "expected_clauses": [9, 16],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q02",
+    "document_id": 2,
+    "question": "What happens if the tenant does not vacate after the agreement expires?",
+    "expected_clauses": [16, 17],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q03",
+    "document_id": 2,
+    "question": "Can the tenant retain possession if the owner does not refund the security deposit?",
+    "expected_clauses": [6],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q04",
+    "document_id": 2,
+    "question": "Who is responsible for electricity and water charges?",
+    "expected_clauses": [5],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q05",
+    "document_id": 2,
+    "question": "When must the tenant pay monthly rent?",
+    "expected_clauses": [2],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q06",
+    "document_id": 2,
+    "question": "What expenses are covered by the monthly maintenance charge?",
+    "expected_clauses": [3],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q07",
+    "document_id": 2,
+    "question": "Who pays the running cost of the elevator and generator?",
+    "expected_clauses": [4],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q08",
+    "document_id": 2,
+    "question": "How much notice is required for early termination?",
+    "expected_clauses": [15],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q09",
+    "document_id": 2,
+    "question": "Which courts have jurisdiction over disputes under the agreement?",
+    "expected_clauses": [20],
+    "answerable": true
+  },
+  {
+    "id": "D2-Q10",
+    "document_id": 2,
+    "question": "Can the tenant sublet the property?",
+    "expected_clauses": [8],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q01",
+    "document_id": 3,
+    "question": "What is the monthly rent?",
+    "expected_clauses": [1],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q02",
+    "document_id": 3,
+    "question": "How much security deposit must the tenant pay?",
+    "expected_clauses": [2],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q03",
+    "document_id": 3,
+    "question": "When must the tenant vacate the premises?",
+    "expected_clauses": [3, 4],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q04",
+    "document_id": 3,
+    "question": "How much notice is required to terminate the agreement?",
+    "expected_clauses": [4],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q05",
+    "document_id": 3,
+    "question": "How is rent calculated for a partial month?",
+    "expected_clauses": [5],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q06",
+    "document_id": 3,
+    "question": "Who is responsible for property taxes?",
+    "expected_clauses": [6],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q07",
+    "document_id": 3,
+    "question": "Who pays electricity and water charges?",
+    "expected_clauses": [7],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q08",
+    "document_id": 3,
+    "question": "What condition must the tenant leave the premises in?",
+    "expected_clauses": [8],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q09",
+    "document_id": 3,
+    "question": "Can the tenant sublet the property?",
+    "expected_clauses": [9],
+    "answerable": true
+  },
+  {
+    "id": "D3-Q10",
+    "document_id": 3,
+    "question": "Who is responsible for maintenance expenses?",
+    "expected_clauses": [11],
+    "answerable": true
+  }
+]

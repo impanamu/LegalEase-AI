@@ -1,0 +1,143 @@
+
+{
+  "document_id": 3,
+  "description": "Evaluation dataset for the completed house rental agreement.",
+  "test_cases": [
+    {
+      "id": 1,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the monthly rent?",
+      "expected_clause_numbers": [1],
+      "expected_answer_points": [
+        "Monthly rent is Rs. 14,500.",
+        "Rent is payable on or before the 5th of every month."
+      ],
+      "unsupported_claims": [
+        "Rent is Rs. 15,000."
+      ]
+    },
+    {
+      "id": 2,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "How much advance has the tenant paid?",
+      "expected_clause_numbers": [2],
+      "expected_answer_points": [
+        "The tenant paid Rs. 1,00,000 as advance.",
+        "The advance is refundable without interest.",
+        "The advance must be refunded at the time of vacating or within 12 months of commencement, whichever is earlier."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 3,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "How much notice is required to terminate the agreement?",
+      "expected_clause_numbers": [4],
+      "expected_answer_points": [
+        "Either party can terminate the agreement with three months' notice."
+      ],
+      "unsupported_claims": [
+        "One month's notice is sufficient."
+      ]
+    },
+    {
+      "id": 4,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "Who pays the electricity and water charges?",
+      "expected_clause_numbers": [7],
+      "expected_answer_points": [
+        "The tenant pays electricity and water charges during occupancy."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 5,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "What happens if the tenant occupies the property for part of a month?",
+      "expected_clause_numbers": [5],
+      "expected_answer_points": [
+        "Rent is charged on a prorated basis for that month."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 6,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "What is the duration of the rental agreement?",
+      "expected_clause_numbers": [1],
+      "expected_answer_points": [
+        "The agreement is valid for twelve months starting January 10, 2011."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 7,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "Who is responsible for property taxes?",
+      "expected_clause_numbers": [6],
+      "expected_answer_points": [
+        "The landlord pays the existing and future taxes, rates, and assessments specified in the agreement."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 8,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "Can the tenant sublet the property?",
+      "expected_clause_numbers": [9],
+      "expected_answer_points": [
+        "The tenant cannot let out the building or any portion of it to another person."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 9,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "What condition should the property be in when the tenant leaves?",
+      "expected_clause_numbers": [8],
+      "expected_answer_points": [
+        "The tenant must leave the premises in good condition, subject to reasonable wear and tear."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 10,
+      "category": "unanswerable",
+      "expected_behavior": "abstain",
+      "question": "What penalty must the tenant pay for staying after the agreement expires?",
+      "expected_clause_numbers": [3, 4],
+      "expected_answer_points": [
+        "The agreement requires vacant possession to be returned.",
+        "It does not specify a financial penalty for overstaying."
+      ],
+      "unsupported_claims": [
+        "The tenant must pay double rent."
+      ]
+    },
+    {
+      "id": 11,
+      "category": "answerable",
+      "expected_behavior": "answer",
+      "question": "Who is responsible for minor repairs?",
+      "expected_clause_numbers": [11],
+      "expected_answer_points": [
+        "The agreement does not specifically assign responsibility for minor repairs.",
+        "Clause 11 states that building maintenance must be mutually agreed upon by the tenant and landlord.",
+        "The expenses for mutually agreed maintenance are adjusted against rent."
+      ],
+      "unsupported_claims": [
+        "The tenant is responsible for all minor repairs.",
+        "The landlord is responsible for all major repairs."
+      ]
+    }
+  ]
+}

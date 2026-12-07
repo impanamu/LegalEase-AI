@@ -13,3 +13,13 @@ dist/
 
 # OS
 .DS_Store
+
+backend/storage/uploads/*
+!backend/storage/uploads/.gitkeep
+backend/storage/faiss/*
+# Pytest
+.pytest_cache/
+
+# Temporary backups
+backend/*_backup.*
+backend/test_config_backup.py

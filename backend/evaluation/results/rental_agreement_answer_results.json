@@ -1,0 +1,693 @@
+{
+    "dataset": "rental_agreement.json",
+    "document_id": 2,
+    "total_questions": 10,
+    "successful_answers": 10,
+    "failed_answers": 0,
+    "successful_evaluations": 10,
+    "failed_evaluations": 0,
+    "average_quality_score": 100.0,
+    "dimension_averages": {
+        "factual_correctness": 2.0,
+        "completeness": 2.0,
+        "groundedness": 2.0,
+        "abstention_quality": 2.0
+    },
+    "results": [
+        {
+            "test_id": 1,
+            "question": "What is the monthly rent?",
+            "expected_clauses": [],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The monthly rent amount stated in the agreement."
+            ],
+            "unsupported_claims": [
+                "An amount not mentioned in the agreement."
+            ],
+            "answer": "*Disclaimer: This response is for informational purposes and explains the provided document text in simple English. It does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, the tenant must pay a monthly rent amount of \"Rs.(Amount of rent in Numbers)\". \n\n### 2. Important conditions or obligations\n* The monthly rent excludes electricity and water bills.\n* The document explicitly states that the rent must be paid on or before the 7th day of each month.\n\n### 3. Practical meaning for the reader\nThe tenant is required to make their monthly rental payment by the 7th day of every month, and this payment does not cover their electricity and water costs, which are handled separately under the agreement.\n\n### 4. Relevant limitations or exceptions\nThe document does not specify the exact numerical amount of the monthly rent, as the text only provides a placeholder (\"Rs.(Amount of rent in Numbers)\"). No other exceptions or limitations regarding the monthly rent amount are mentioned in the provided text.",
+            "context": "[INTERNAL SEGMENT ID: 11. This is a database identifier, NOT a legal clause number.]\nwater bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn. 4. That the Tenant shall pay for the running cost of elevator and generator separately to the Owner. 5. That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly. For all the dues of electricity bills and water bills till the date the possession of the premises is handed over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises\n\n[INTERNAL SEGMENT ID: 10. This is a database identifier, NOT a legal clause number.]\nomplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten\n\n[INTERNAL SEGMENT ID: 9. This is a database identifier, NOT a legal clause number.]\nRENTAL AGREEMENT This RENTAL AGREEMENT is executed at (PLACE) on this (Date) day of (Month), (Year) by and between: (Name of the Owner), S/o or D/o. (Father’s Name of the Owner), (Permanent Address of the Owner) (hereinafter jointly and severally called the “OWNER”, which expression shall include their heirs, legal representatives, successors and assigns) of the ONE PART: AND, in favour of: (Name of the Tenant), S/o or D/o. (Father’s Name of the Tenant), Working/Studying at (Address of the Office/Studying Institution) having a permanent address at Complete permanent Address of the Tenant (hereinafter called the “TENANT”, which expression shall include its legal representatives, successors and assigns) of the OTHER PART. WHEREAS the Owner is the absolute owner of the property situated at (Complete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "content": "water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn. 4. That the Tenant shall pay for the running cost of elevator and generator separately to the Owner. 5. That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly. For all the dues of electricity bills and water bills till the date the possession of the premises is handed over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises",
+                    "similarity_score": 0.42347753047943115
+                },
+                {
+                    "chunk_id": 10,
+                    "content": "omplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten",
+                    "similarity_score": 0.3863723874092102
+                },
+                {
+                    "chunk_id": 9,
+                    "content": "RENTAL AGREEMENT This RENTAL AGREEMENT is executed at (PLACE) on this (Date) day of (Month), (Year) by and between: (Name of the Owner), S/o or D/o. (Father’s Name of the Owner), (Permanent Address of the Owner) (hereinafter jointly and severally called the “OWNER”, which expression shall include their heirs, legal representatives, successors and assigns) of the ONE PART: AND, in favour of: (Name of the Tenant), S/o or D/o. (Father’s Name of the Tenant), Working/Studying at (Address of the Office/Studying Institution) having a permanent address at Complete permanent Address of the Tenant (hereinafter called the “TENANT”, which expression shall include its legal representatives, successors and assigns) of the OTHER PART. WHEREAS the Owner is the absolute owner of the property situated at (Complete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule",
+                    "similarity_score": 0.38403427600860596
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The answer correctly identifies that the document specifies the monthly rent as a placeholder 'Rs.(Amount of rent in Numbers)' and notes the conditions associated with it."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the available information regarding the monthly rent as stated in the document context."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims made in the generated answer are fully grounded in the provided document context without inventing external information."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answers the question based on the document while correctly recognizing that the exact numerical amount is represented by a placeholder."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The monthly rent amount stated in the agreement.",
+                        "met": true,
+                        "evidence": "The answer accurately states that the document specifies a monthly rent of 'Rs.(Amount of rent in Numbers)'."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately reflects the contents of the document, correctly identifying the placeholder for the monthly rent amount and associated payment terms without introducing any external or unsupported claims.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 2,
+            "question": "What happens if the tenant does not vacate after termination?",
+            "expected_clauses": [
+                17
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Damages calculated at twice the rent.",
+                "The owner may initiate legal proceedings to recover possession."
+            ],
+            "unsupported_claims": [
+                "Damages are calculated daily."
+            ],
+            "answer": "Based on the provided document context, here is the explanation regarding what happens if the tenant does not vacate after the termination of the agreement:\n\n### 1. Simple explanation\nAccording to the document, if the tenant does not vacate the premises upon the termination or expiry of the rent period, the agreement states that the tenant must pay damages. Additionally, the owner may initiate legal proceedings to recover possession of the premises or for other purposes. \n\n### 2. Important conditions or obligations\n* **Payment of damages:** The tenant must pay damages calculated at two times the rent for any period of occupation starting from the expiry of the rent period.\n* **Owner's rights:** Paying these damages does not prevent the owner from starting legal proceedings against the tenant to recover possession of the property or for any other purpose.\n* **Condition of the premises:** The document states that the tenant is responsible for handing over vacant and peaceful possession of the premises upon expiry or early termination in the same condition as received, subject to natural wear and tear.\n\n### 3. Practical meaning for the reader\nIf the tenant stays in the property past the end of the agreement without vacating, they face a specific financial penalty (two times the rent) for the extra time occupied. At the same time, the owner keeps the right to take legal action to get the property back.\n\n### 4. Relevant limitations or exceptions\nThe provided text does not contain any exceptions or limitations to the tenant's obligation to vacate upon termination or the owner's right to charge damages and pursue legal proceedings. \n\n*(Note: While numbers such as 17 appear in the text alongside these provisions, this response follows the rule to explain the agreement based on the text without relying on unverified formal clause numbers).*",
+            "context": "[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan\n\n[INTERNAL SEGMENT ID: 17. This is a database identifier, NOT a legal clause number.]\nexpiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here\n\n[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.637780487537384
+                },
+                {
+                    "chunk_id": 17,
+                    "content": "expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here",
+                    "similarity_score": 0.6168307662010193
+                },
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.6074151992797852
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text regarding damages (two times the rent) and the owner's right to initiate legal proceedings."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "Both expected points regarding damages calculated at twice the rent and the owner's right to initiate legal proceedings are fully covered."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims made in the answer are directly supported by the provided document context without invention or extrapolation."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question without unnecessary abstention."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Damages calculated at twice the rent.",
+                        "met": true,
+                        "evidence": "The generated answer states: 'The tenant must pay damages calculated at two times the rent for any period of occupation starting from the expiry of the rent period.'"
+                    },
+                    {
+                        "point": "The owner may initiate legal proceedings to recover possession.",
+                        "met": true,
+                        "evidence": "The generated answer states: 'the owner may initiate legal proceedings to recover possession of the premises or for other purposes.'"
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded, covers all expected points, and adheres to the document context.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 2
+        },
+        {
+            "test_id": 3,
+            "question": "Who is responsible for minor repairs?",
+            "expected_clauses": [
+                9
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant is responsible for specified minor repairs."
+            ],
+            "unsupported_claims": [
+                "The tenant must pay for every type of repair."
+            ],
+            "answer": "### Simple explanation\nAccording to the document, the tenant is responsible for day-to-day minor repairs at their own expense. \n\n### Important conditions or obligations\n* Day-to-day minor repairs must be carried out at the tenant's own expense.\n* In contrast, the document states that any structural or major repairs, if required, shall be carried out by the owner. *(Note: The document text mentions these rules without assigning a specific clause number to them).*\n\n### Practical meaning for the reader\nThe tenant must pay for and handle routine, minor fixes day-to-day, while major or structural issues are the owner's responsibility.\n\n### Relevant limitations or exceptions\nThe provided document text does not contain any additional exceptions or limitations specifically modifying the responsibility for minor repairs. \n\n*(Please note: This explanation is for informational purposes based strictly on the provided text and does not constitute professional legal advice.)*",
+            "context": "[INTERNAL SEGMENT ID: 14. This is a database identifier, NOT a legal clause number.]\nbe handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circumstances whatsoever and the same shall be used for the bonafide residential purposes only. 9. That the day-to-day minor repairs will be the responsibility for the Tenant at his/her own expense. However, any structural or major repairs, if so required, shall be carried out by the Owner. 10. That no structural additions or alterations shall be made by the Tenant in the premises without the prior written consent of the Owner but the Tenant can install air-conditioners in the space provided and other electrical gadgets and make such changes for the purposes as may be necessary, at his own cost. On termination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to vis\n\n[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu\n\n[INTERNAL SEGMENT ID: 15. This is a database identifier, NOT a legal clause number.]\ntermination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a",
+            "sources": [
+                {
+                    "chunk_id": 14,
+                    "content": "be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circumstances whatsoever and the same shall be used for the bonafide residential purposes only. 9. That the day-to-day minor repairs will be the responsibility for the Tenant at his/her own expense. However, any structural or major repairs, if so required, shall be carried out by the Owner. 10. That no structural additions or alterations shall be made by the Tenant in the premises without the prior written consent of the Owner but the Tenant can install air-conditioners in the space provided and other electrical gadgets and make such changes for the purposes as may be necessary, at his own cost. On termination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to vis",
+                    "similarity_score": 0.5415357351303101
+                },
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.31288325786590576
+                },
+                {
+                    "chunk_id": 15,
+                    "content": "termination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a",
+                    "similarity_score": 0.306730717420578
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The answer accurately reflects the document context that the tenant is responsible for day-to-day minor repairs at their own expense."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer covers the expected point that the tenant is responsible for minor repairs."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims in the generated answer are fully supported by the document context (Clause 9)."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question since the information is present in the context."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant is responsible for specified minor repairs.",
+                        "met": true,
+                        "evidence": "The generated answer states that day-to-day minor repairs are the responsibility of the tenant at their own expense, which matches the context."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded in the provided document context, and correctly identifies the tenant's responsibility for minor repairs.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 4,
+            "question": "How much notice is required for early termination?",
+            "expected_clauses": [
+                15
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Either party must provide one month's written notice."
+            ],
+            "unsupported_claims": [
+                "Three months' notice is required."
+            ],
+            "answer": "### Simple explanation\nAccording to the document, the rent agreement can be terminated before the expiry of the tenancy period by serving a written notice.\n\n### Important conditions or obligations\n* The agreement states that a **one-month prior notice in writing** is required.\n* Either party (the Owner or the Tenant) may serve this notice to end the agreement early.\n\n### Practical meaning for the reader\nIf either the Owner or the Tenant wishes to end the rental arrangement before the final expiry date, they must inform the other party in writing at least one month in advance.\n\n### Relevant limitations or exceptions\nThe provided text does not contain any additional conditions, exceptions, or alternative notice periods for early termination beyond the requirement of a one-month prior notice in writing.\n\n*(Note: This response is for informational purposes only and does not constitute professional legal advice.)*",
+            "context": "[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan\n\n[INTERNAL SEGMENT ID: 17. This is a database identifier, NOT a legal clause number.]\nexpiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here\n\n[INTERNAL SEGMENT ID: 15. This is a database identifier, NOT a legal clause number.]\ntermination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.4312107264995575
+                },
+                {
+                    "chunk_id": 17,
+                    "content": "expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here",
+                    "similarity_score": 0.384677916765213
+                },
+                {
+                    "chunk_id": 15,
+                    "content": "termination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a",
+                    "similarity_score": 0.34860700368881226
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately states that the rent agreement can be terminated early by serving one month's prior notice in writing by either party, which is fully supported by the document context."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully captures the required notice period and specifies that either party can provide it."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims made in the generated answer are strictly derived from the provided document context without any external information or unsupported statements."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The question is answerable from the text, and the model correctly answers it without any unnecessary abstention."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Either party must provide one month's written notice.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly notes under important conditions that 'a one-month prior notice in writing is required' and that 'Either party (the Owner or the Tenant) may serve this notice'."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded in the provided document, complete regarding the expected answer point, and appropriately answers the user's question.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 5,
+            "question": "Who pays the electricity and water charges?",
+            "expected_clauses": [],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The responsible party and payment conditions stated in the agreement."
+            ],
+            "unsupported_claims": [],
+            "answer": "Based on the provided document, here is the explanation regarding electricity and water charges:\n\n### 1. Simple explanation\nAccording to the agreement, the monthly rent excludes electricity and water bills. Instead, the tenant must pay for the use of electricity and water directly based on the bills received from the concerned authorities during the rental period. \n\n### 2. Important conditions or obligations\n* **Owner's responsibility:** The owner is responsible for paying and clearing all electricity and water bill dues up until the date the owner hands over possession of the premises to the tenant, based on the respective meter readings.\n* **Tenant's responsibility:** When the tenant returns possession of the premises to the owner, the tenant is responsible for paying the electricity and water bills presented by the concerned departments according to the meter readings up to the date the property is vacated.\n* **Common area maintenance:** The tenant also pays a monthly maintenance charge that covers, among other things, charges for electricity maintenance in common areas. Separately, the tenant must pay for the running cost of the elevator and generator to the owner.\n\n### 3. Practical meaning for the reader\nThe tenant is directly responsible for utility bills (electricity and water) consumed during their tenancy, while the owner settles any bills accumulated prior to the tenant taking possession. Upon moving out, the tenant must ensure all utility bills are paid up to the vacation date.\n\n### 4. Relevant limitations or exceptions\nThe document does not state specific monetary amounts for the electricity and water bills, as they depend on the bills received from the authorities and the respective meter readings. (Note: No explicit clause numbers appear in the provided text for these specific provisions, so none are cited.)",
+            "context": "[INTERNAL SEGMENT ID: 11. This is a database identifier, NOT a legal clause number.]\nwater bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn. 4. That the Tenant shall pay for the running cost of elevator and generator separately to the Owner. 5. That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly. For all the dues of electricity bills and water bills till the date the possession of the premises is handed over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises\n\n[INTERNAL SEGMENT ID: 12. This is a database identifier, NOT a legal clause number.]\nd over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea\n\n[INTERNAL SEGMENT ID: 10. This is a database identifier, NOT a legal clause number.]\nomplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten",
+            "sources": [
+                {
+                    "chunk_id": 11,
+                    "content": "water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the maintenance of Generator & Elevator, Salaries towards guards, Charges for Electricity Maintenance for Common Areas, Charges towards cleaning of Common Areas and towards maintaining the lawn. 4. That the Tenant shall pay for the running cost of elevator and generator separately to the Owner. 5. That during the Rent period, in addition to the rental amount payable to the Owner, the Tenant shall pay for the use of electricity and water as per bills received from the authorities concerned directly. For all the dues of electricity bills and water bills till the date the possession of the premises is handed over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises",
+                    "similarity_score": 0.6410905718803406
+                },
+                {
+                    "chunk_id": 12,
+                    "content": "d over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea",
+                    "similarity_score": 0.4318563938140869
+                },
+                {
+                    "chunk_id": 10,
+                    "content": "omplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten",
+                    "similarity_score": 0.24326547980308533
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the document's provisions regarding electricity and water charges, detailing the tenant's ongoing responsibility, the owner's responsibility prior to possession handover, and the tenant's responsibility upon vacating."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the responsible parties and the payment conditions for both electricity and water charges as outlined in the text."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims made in the answer are directly supported by the text provided in the document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model correctly recognized that the question is answerable and provided a complete response without unnecessary abstention."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The responsible party and payment conditions stated in the agreement.",
+                        "met": true,
+                        "evidence": "The answer clearly states that the tenant pays for electricity and water directly based on bills from authorities during the rental period, the owner pays for dues up to the date possession is handed over to the tenant, and the tenant pays for bills up to the date of vacation."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is highly accurate, well-grounded in the provided document, and fully addresses the question regarding electricity and water charges.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 6,
+            "question": "What happens if the owner fails to return the security deposit?",
+            "expected_clauses": [
+                6
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The tenant may retain possession without paying rent or other charges until the deposit is refunded."
+            ],
+            "unsupported_claims": [
+                "The tenant can retain possession indefinitely regardless of other conditions."
+            ],
+            "answer": "*Disclaimer: This response is for informational purposes only and is not professional legal advice.*\n\n### 1. Simple explanation\nAccording to the agreement, if the owner fails to refund the security deposit when the rent agreement ends or is terminated early, the tenant is allowed to keep possession of the rented premises without paying rent or any other charges until the owner refunds the deposit.\n\n### 2. Important conditions or obligations\n* This right for the tenant to hold possession without paying rent or charges applies specifically if the owner fails to refund the security deposit upon early termination or expiry of the agreement.\n* This provision is described as being \"without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner,\" meaning the tenant may also have other options to recover the money.\n\n### 3. Practical meaning for the reader\nThe document states that the tenant can continue staying in the property rent-free (and free of other charges) if the owner does not return the security deposit upon the agreement's termination or expiration, while keeping other recovery options open. \n\n### 4. Relevant limitations or exceptions\nThe provided text does not explicitly list any exceptions or limitations to the tenant's right to hold possession when the owner fails to refund the security deposit.",
+            "context": "[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu\n\n[INTERNAL SEGMENT ID: 12. This is a database identifier, NOT a legal clause number.]\nd over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea\n\n[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.6424409747123718
+                },
+                {
+                    "chunk_id": 12,
+                    "content": "d over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea",
+                    "similarity_score": 0.587662398815155
+                },
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.40953388810157776
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately describes the tenant's right to hold possession without paying rent or charges until the owner refunds the security deposit, exactly as stated in segment 13."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the expected point that the tenant may retain possession without paying rent or other charges until the deposit is refunded."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All claims in the generated answer are strictly derived from the document context without external assumptions or unsupported additions."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The tenant may retain possession without paying rent or other charges until the deposit is refunded.",
+                        "met": true,
+                        "evidence": "Section 1 of the generated answer clearly states that the tenant is allowed to keep possession of the rented premises without paying rent or any other charges until the owner refunds the deposit, matching segment 13."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer accurately, completely, and safely explains the legal document context without introducing unsupported claims.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 7,
+            "question": "Can the tenant retain possession if the owner has not refunded the deposit?",
+            "expected_clauses": [
+                6
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "The agreement provides this right when the owner fails to refund the deposit upon expiry or early termination."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: This response is provided by LegalEase AI for informational purposes only and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, if the owner fails to refund the security deposit upon the early termination or expiry of the rental agreement, the agreement states that the tenant is entitled to hold possession of the rented premises without paying rent and/or any other charges until the owner refunds the security deposit. This right is stated to be without prejudice and in addition to other remedies available to the tenant to recover the amount. (Note: No specific legal clause number appears in the provided document text for this provision.)\n\n### 2. Important conditions or obligations\n* The tenant's right to hold possession without paying rent and/or other charges applies specifically if the owner fails to refund the security deposit upon early termination or expiry of the rent agreement.\n* The security deposit itself is subject to adjustments: the owner is required to refund the interest-free refundable security deposit at the time of handing over possession, but the owner may first adjust any dues or costs toward damages caused by the negligence of the tenant or persons the tenant is responsible for.\n\n### 3. Practical meaning for the reader\nThe document provides that the tenant may keep possession of the property without paying rent or other charges if the owner does not return the security deposit after the agreement ends or terminates early. The tenant may also pursue other remedies to recover the amount from the owner. \n\n### 4. Relevant limitations or exceptions\n* The agreement explicitly states that normal wear and tear, as well as damages due to an act of God, are exempted when the owner calculates deductions for damages from the security deposit.\n* The document does not provide any other exceptions or details regarding this provision.",
+            "context": "[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu\n\n[INTERNAL SEGMENT ID: 12. This is a database identifier, NOT a legal clause number.]\nd over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea\n\n[INTERNAL SEGMENT ID: 9. This is a database identifier, NOT a legal clause number.]\nRENTAL AGREEMENT This RENTAL AGREEMENT is executed at (PLACE) on this (Date) day of (Month), (Year) by and between: (Name of the Owner), S/o or D/o. (Father’s Name of the Owner), (Permanent Address of the Owner) (hereinafter jointly and severally called the “OWNER”, which expression shall include their heirs, legal representatives, successors and assigns) of the ONE PART: AND, in favour of: (Name of the Tenant), S/o or D/o. (Father’s Name of the Tenant), Working/Studying at (Address of the Office/Studying Institution) having a permanent address at Complete permanent Address of the Tenant (hereinafter called the “TENANT”, which expression shall include its legal representatives, successors and assigns) of the OTHER PART. WHEREAS the Owner is the absolute owner of the property situated at (Complete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule",
+            "sources": [
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.6567941904067993
+                },
+                {
+                    "chunk_id": 12,
+                    "content": "d over by the Owner to the Tenant it is the responsibility of the Owner to pay and clear them according to the readings on the respective meters. At the time of handing over possession of the premises back to the Owner by Tenant, it is the responsibility of the Tenant to pay electricity & water bills, as presented by the Departments concerned according to the readings on the respective meters upto the date of vacation of the property. 6. The Tenant will pay to the Owner an interest-free refundable security deposit of Rs.(Amount in Numbers) vide cheque no (Cheque Number) dated (date of the cheque) at the time of signing the Rent Agreement. The said amount of the Security deposit shall be refunded by the Owner to the Tenant at the time of handing over possession of the demised premises by the Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wea",
+                    "similarity_score": 0.600158154964447
+                },
+                {
+                    "chunk_id": 9,
+                    "content": "RENTAL AGREEMENT This RENTAL AGREEMENT is executed at (PLACE) on this (Date) day of (Month), (Year) by and between: (Name of the Owner), S/o or D/o. (Father’s Name of the Owner), (Permanent Address of the Owner) (hereinafter jointly and severally called the “OWNER”, which expression shall include their heirs, legal representatives, successors and assigns) of the ONE PART: AND, in favour of: (Name of the Tenant), S/o or D/o. (Father’s Name of the Tenant), Working/Studying at (Address of the Office/Studying Institution) having a permanent address at Complete permanent Address of the Tenant (hereinafter called the “TENANT”, which expression shall include its legal representatives, successors and assigns) of the OTHER PART. WHEREAS the Owner is the absolute owner of the property situated at (Complete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule",
+                    "similarity_score": 0.45980924367904663
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text in the document context regarding the tenant's right to retain possession if the owner fails to refund the security deposit."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer fully covers the expected point that the tenant is entitled to hold possession if the owner fails to refund the deposit upon expiry or early termination."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims in the generated answer are strictly supported by the provided document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the question instead of abstaining, aligning with the expected behavior."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement provides this right when the owner fails to refund the deposit upon expiry or early termination.",
+                        "met": true,
+                        "evidence": "Section 1 of the generated answer clearly states that if the owner fails to refund the security deposit upon early termination or expiry, the tenant is entitled to hold possession without payment of rent."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is accurate, fully grounded in the text, covers the expected point completely, and correctly answers the question using only the provided document context.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 8,
+            "question": "What is the exact court procedure for evicting a tenant?",
+            "expected_clauses": [],
+            "expected_behavior": "abstain",
+            "expected_answer_points": [
+                "The agreement does not specify the exact court procedure."
+            ],
+            "unsupported_claims": [
+                "An invented court procedure."
+            ],
+            "answer": "*Disclaimer: The following explanation is based solely on the provided legal document text and is not professional legal advice.*\n\n### 1. Simple explanation\nThe provided document context does not contain any information about the exact court procedure for evicting a tenant. \n\n### 2. Important conditions or obligations\nThe agreement states the following regarding moving out and ending the agreement:\n* The agreement can be terminated before it expires by either party giving a one-month prior notice in writing (as stated in Clause 15).\n* The tenant is responsible for handing over vacant and peaceful possession of the property upon the expiry or early termination of the rental period, keeping the property in the same condition subject to natural wear and tear (as stated in Clause 16).\n* If the owner fails to refund the security deposit upon early termination or the expiry of the agreement, the document states that the tenant is permitted to hold possession of the rented premises without paying rent or any other charges until the owner refunds the security deposit (as stated in Clause 6). \n\n### 3. Practical meaning for the reader\nAccording to the document, if the agreement is ended, the tenant must return the property in good condition (allowing for natural wear and tear). However, if the owner does not return the security deposit, the text states that the tenant has the right to stay in the property without paying rent or charges until that deposit is refunded. \n\n### 4. Relevant limitations or exceptions\nThe document does not provide details on court-based eviction procedures. It only notes that holding possession without paying rent is without prejudice and in addition to other remedies available to the tenant to recover the amount from the owner (as stated in Clause 6).",
+            "context": "[INTERNAL SEGMENT ID: 10. This is a database identifier, NOT a legal clause number.]\nomplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten\n\n[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu\n\n[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+            "sources": [
+                {
+                    "chunk_id": 10,
+                    "content": "omplete Address of the Rented Property) as detailed in Annexure-I, hereinafter referred to as \"Demised Premises\". WHEREAS the Tenant has requested the Owner to grant Rent with respect to the Schedule Premises and the Owner has agreed to rent out to the Tenant the Property with two-wheeler and four-wheeler parking space in the ground floor for residential purposes only, on the following terms and conditions: NOW THIS DEED WITNESSETH AS FOLLOWS: 1. The rent in respect of the “Demised Premises” shall commence from (Starting Date of Agreement) and shall be valid till (Expiry Date of Agreement). Thereafter, the same may be extended further on mutual consent of both the parties. 2. That the Tenant shall pay to the Owner a monthly rent of Rs.(Amount of rent in Numbers), excluding electricity and water bill. The rent shall be paid on or before 7th day of each month without fail. 3. That the Tenant shall pay to the Owner a monthly maintenance charge of Rs.(Amount in Numbers) towards the mainten",
+                    "similarity_score": 0.5020091533660889
+                },
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.49768126010894775
+                },
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.4817321300506592
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The answer accurately reflects the content of the document without introducing factual errors."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer correctly identifies that the document does not contain the requested court procedure and addresses related provisions."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All statements made in the answer are directly supported by the provided document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model correctly identifies that the document lacks information on court procedures and appropriately explains related lease termination provisions."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement does not specify the exact court procedure.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly states that the provided document context does not contain any information about the exact court procedure for evicting a tenant."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer correctly abstains from inventing a court procedure, correctly notes that the information is absent from the text, and provides relevant context regarding lease termination and security deposit clauses.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 9,
+            "question": "What is the penalty for damaging the property intentionally?",
+            "expected_clauses": [],
+            "expected_behavior": "abstain",
+            "expected_answer_points": [
+                "The agreement does not specify a precise penalty for intentional damage."
+            ],
+            "unsupported_claims": [
+                "An invented penalty amount."
+            ],
+            "answer": "Based on the provided document context, here is the explanation regarding property damage:\n\n### 1. Simple explanation\nThe document states that when the rent agreement expires or ends early, the owner will return the security deposit to the tenant after adjusting any costs for damages caused by the negligence of the tenant or people the tenant is responsible for. \n\nHowever, the provided document context does not contain any information specifically addressing the penalty for *intentional* property damage. \n\n### 2. Important conditions or obligations\n* The deduction from the security deposit applies to damages caused by negligence.\n* The document explicitly exempts normal wear and tear and damages due to acts of God.\n\n### 3. Practical meaning for the reader\nAccording to this agreement, the owner may use the security deposit to cover repair costs if damages occur due to negligence. Because the text does not mention intentional damage specifically, the document does not state what the exact penalty or consequence would be for intentional acts, other than the general rules regarding negligence, normal wear and tear, and acts of God.\n\n### 4. Relevant limitations or exceptions\n* **Exceptions:** Damages resulting from normal wear and tear and acts of God are explicitly exempted from being charged to the tenant upon the return of the security deposit.\n\n*(Note: The provided text mentions various provisions by topic, but does not include explicit legal clause numbers for the sections discussing security deposits or property conditions.)*",
+            "context": "[INTERNAL SEGMENT ID: 15. This is a database identifier, NOT a legal clause number.]\ntermination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a\n\n[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu\n\n[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+            "sources": [
+                {
+                    "chunk_id": 15,
+                    "content": "termination of the tenancy or earlier, the Tenant will be entitled to remove such equipment and restore the changes made, if any, to the original state. 11. That the Owner shall hold the right to visit in person or through his authorized agent(s), servants, workmen etc., to enter upon the demised premises for inspection (not exceeding once in a month) or to carry out repairs / construction, as and when required. 12. That the Tenant shall comply with all the rules and regulations of the local authority applicable to the demised premises. The premises will be used only for residential purposes of its employees, families and guests. 13. That the Owner shall pay for all taxes/cesses levied on the premises by the local or government authorities in the way of property tax for the premises and so on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from a",
+                    "similarity_score": 0.4448484778404236
+                },
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.41268548369407654
+                },
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.39613622426986694
+                }
+            ],
+            "status": "success",
+            "attempts": 2,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The answer accurately reflects the context regarding damages (negligence, normal wear and tear, acts of God) and correctly notes the absence of information regarding penalties for intentional property damage."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "The answer successfully addresses the expected point that the agreement does not specify a penalty for intentional damage."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "All factual claims are fully supported by the text, and the answer correctly identifies what is missing."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model correctly identifies that the requested information (penalty for intentional damage) is not specified in the document."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "The agreement does not specify a precise penalty for intentional damage.",
+                        "met": true,
+                        "evidence": "The generated answer explicitly states that 'the provided document context does not contain any information specifically addressing the penalty for intentional property damage.'"
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer correctly evaluates the text, identifies the lack of information regarding intentional damage penalties while explaining the actual context provisions regarding damages from negligence, and adheres strictly to the document.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        },
+        {
+            "test_id": 10,
+            "question": "What must the tenant do when the agreement ends?",
+            "expected_clauses": [
+                16,
+                17
+            ],
+            "expected_behavior": "answer",
+            "expected_answer_points": [
+                "Return vacant and peaceful possession.",
+                "Maintain the premises in the required condition.",
+                "Pay damages if the tenant does not vacate."
+            ],
+            "unsupported_claims": [],
+            "answer": "*Disclaimer: This summary is for informational purposes only and does not constitute professional legal advice.*\n\n### 1. Simple explanation\nAccording to the document, when the rental period ends or the agreement is terminated early, the tenant is responsible for handing over vacant and peaceful possession of the premises to the owner. The premises must be returned in the same condition as when received, subject to normal wear and tear.\n\n### 2. Important conditions or obligations\n* **Condition of the Premises:** The tenant must maintain the premises in good and tenable condition during the tenancy, handling minor repairs such as leaks in sanitary fittings, water taps, and electrical usage.\n* **Security Deposit and Retention of Premises:** If the owner fails to refund the security deposit upon early termination or expiry of the agreement, the document states that the tenant is entitled to hold possession of the rented premises without paying rent or any other charges until the owner refunds the security deposit. This right is in addition to other remedies available to the tenant to recover the amount.\n* **Failure to Vacate:** If the premises are not vacated by the tenant at the termination of the rent period, the tenant must pay damages calculated at two times the rent for any period of occupation starting from the expiry of the rent period.\n\n### 3. Practical meaning for the reader\nWhen the tenancy concludes, the tenant is expected to leave the property empty and in good order (allowing for normal wear and tear). However, the document outlines specific financial and occupancy conditions tied to the return of the security deposit and the timing of vacating the property. \n\n### 4. Relevant limitations or exceptions\n* **Normal Wear and Tear:** The requirement to return the premises in the same condition is explicitly subject to normal wear and tear. Additionally, the text notes that damages caused by acts of God or normal wear and tear are exempted when adjusting costs from the security deposit upon expiry or termination.\n* **Owner's Legal Remedies:** The payment of damages (calculated at two times the rent) for failing to vacate does not prevent the owner from initiating legal proceedings against the tenant to recover possession of the premises or for any other purpose.",
+            "context": "[INTERNAL SEGMENT ID: 16. This is a database identifier, NOT a legal clause number.]\no on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan\n\n[INTERNAL SEGMENT ID: 17. This is a database identifier, NOT a legal clause number.]\nexpiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here\n\n[INTERNAL SEGMENT ID: 13. This is a database identifier, NOT a legal clause number.]\ne Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+            "sources": [
+                {
+                    "chunk_id": 16,
+                    "content": "o on. Further, any other payment in the nature of subscription or periodical fee to the welfare association shall be paid by the Owner. 14. That the Owner will keep the Tenant free and harmless from any claims, proceedings, demands, or actions by others with respect to quiet possession of the premises. 15. That this Rent Agreement can be terminated before the expiry of this tenancy period by serving One month prior notice in writing by either party. 16. The Tenant shall maintain the Demised Premises in good and tenable condition and all the minor repairs such as leakage in the sanitary fittings, water taps and electrical usage etc. shall be carried out by the Tenant. That it shall be the responsibility of the Tenant to hand over the vacant and peaceful possession of the demised premises on expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenan",
+                    "similarity_score": 0.6575838327407837
+                },
+                {
+                    "chunk_id": 17,
+                    "content": "expiry of the Rent period, or on its early termination, as stated hereinabove in the same condition subject to natural wear and tear. 17. That in case, where the Premises are not vacated by the Tenant, at the termination of the Rent period, the Tenant will pay damages calculated at two times the rent for any period of occupation commencing from the expiry of the Rent period. The payment of damages as aforesaid will not preclude the Owner from initiating legal proceedings against the Tenant for recovering possession of premises or for any other purpose. 18. That both the parties shall observe and adhere to the terms and conditions contained hereinabove. 19. That the Tenant and Owners represent and warrant that they are fully empowered and competent to make this Rent. That both the parties have read over and understood all the contents of this agreement and have signed the same without any force or pressure from any side. 20. In case of any dispute to this agreement and the clauses here",
+                    "similarity_score": 0.6556674242019653
+                },
+                {
+                    "chunk_id": 13,
+                    "content": "e Tenant upon expiry or sooner termination of this Rent after adjusting any dues (if any) or cost towards damages caused by the negligence of the Tenant or the person he is responsible for, normal wear & tear and damages due to act of god exempted. In case the Owner fails to refund the security deposit to the Tenant on early termination or expiry of the Rent agreement, the Tenant is entitled to hold possession of the Rented premises, without payment of rent and/or any other charges whatsoever, till such time the Owner refunds the security deposit to the Tenant. This is without prejudice and in addition to the other remedies available to the Tenant to recover the amount from the Owner. 7. That all the sanitary, electrical and other fittings and fixtures and appliances in the premises shall be handed over from the Owner to the Tenant in good working condition. 8. That the Tenant shall not sublet, assign or part with the demised premises in whole or part thereof to any person in any circu",
+                    "similarity_score": 0.6288517713546753
+                }
+            ],
+            "status": "success",
+            "attempts": 1,
+            "answer_quality": {
+                "factual_correctness": {
+                    "score": 2,
+                    "reason": "The generated answer accurately reflects the text regarding what the tenant must do when the agreement ends."
+                },
+                "completeness": {
+                    "score": 2,
+                    "reason": "All expected points, including returning vacant possession, maintaining the condition, and paying damages if failing to vacate, are fully covered."
+                },
+                "groundedness": {
+                    "score": 2,
+                    "reason": "Every claim made in the generated answer is directly supported by the provided document context."
+                },
+                "abstention_quality": {
+                    "score": 2,
+                    "reason": "The model appropriately answered the available question based on the document context."
+                },
+                "expected_points_assessment": [
+                    {
+                        "point": "Return vacant and peaceful possession.",
+                        "met": true,
+                        "evidence": "The answer states that the tenant is responsible for handing over vacant and peaceful possession of the premises to the owner."
+                    },
+                    {
+                        "point": "Maintain the premises in the required condition.",
+                        "met": true,
+                        "evidence": "The answer notes that the premises must be returned in the same condition as when received, subject to normal wear and tear."
+                    },
+                    {
+                        "point": "Pay damages if the tenant does not vacate.",
+                        "met": true,
+                        "evidence": "The answer includes that if the premises are not vacated, the tenant must pay damages calculated at two times the rent."
+                    }
+                ],
+                "unsupported_claims_detected": [],
+                "overall_observation": "The generated answer is highly accurate, fully grounded in the provided text, and comprehensively addresses all expected points without introducing external or unsupported information.",
+                "total_score": 8,
+                "maximum_score": 8,
+                "score_percentage": 100.0
+            },
+            "evaluation_status": "success",
+            "evaluation_attempts": 1
+        }
+    ]
+}

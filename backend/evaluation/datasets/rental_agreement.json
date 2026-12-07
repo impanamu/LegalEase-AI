@@ -1,0 +1,124 @@
+
+{
+  "document_id": 2,
+  "description": "Evaluation dataset for LegalEase AI using a rental agreement.",
+  "test_cases": [
+    {
+      "id": 1,
+      "category": "answerable",
+      "question": "What is the monthly rent?",
+      "expected_clause_numbers": [],
+      "expected_answer_points": [
+        "The monthly rent amount stated in the agreement."
+      ],
+      "unsupported_claims": [
+        "An amount not mentioned in the agreement."
+      ]
+    },
+    {
+      "id": 2,
+      "category": "answerable",
+      "question": "What happens if the tenant does not vacate after termination?",
+      "expected_clause_numbers": [17],
+      "expected_answer_points": [
+        "Damages calculated at twice the rent.",
+        "The owner may initiate legal proceedings to recover possession."
+      ],
+      "unsupported_claims": [
+        "Damages are calculated daily."
+      ]
+    },
+    {
+      "id": 3,
+      "category": "answerable",
+      "question": "Who is responsible for minor repairs?",
+      "expected_clause_numbers": [9],
+      "expected_answer_points": [
+        "The tenant is responsible for specified minor repairs."
+      ],
+      "unsupported_claims": [
+        "The tenant must pay for every type of repair."
+      ]
+    },
+    {
+      "id": 4,
+      "category": "answerable",
+      "question": "How much notice is required for early termination?",
+      "expected_clause_numbers": [15],
+      "expected_answer_points": [
+        "Either party must provide one month's written notice."
+      ],
+      "unsupported_claims": [
+        "Three months' notice is required."
+      ]
+    },
+    {
+      "id": 5,
+      "category": "answerable",
+      "question": "Who pays the electricity and water charges?",
+      "expected_clause_numbers": [],
+      "expected_answer_points": [
+        "The responsible party and payment conditions stated in the agreement."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 6,
+      "category": "exception",
+      "question": "What happens if the owner fails to return the security deposit?",
+      "expected_clause_numbers": [6],
+      "expected_answer_points": [
+        "The tenant may retain possession without paying rent or other charges until the deposit is refunded."
+      ],
+      "unsupported_claims": [
+        "The tenant can retain possession indefinitely regardless of other conditions."
+      ]
+    },
+    {
+      "id": 7,
+      "category": "exception",
+      "question": "Can the tenant retain possession if the owner has not refunded the deposit?",
+      "expected_clause_numbers": [6],
+      "expected_answer_points": [
+        "The agreement provides this right when the owner fails to refund the deposit upon expiry or early termination."
+      ],
+      "unsupported_claims": []
+    },
+    {
+      "id": 8,
+      "category": "unanswerable",
+      "question": "What is the exact court procedure for evicting a tenant?",
+      "expected_clause_numbers": [],
+      "expected_answer_points": [
+        "The agreement does not specify the exact court procedure."
+      ],
+      "unsupported_claims": [
+        "An invented court procedure."
+      ]
+    },
+    {
+      "id": 9,
+      "category": "unanswerable",
+      "question": "What is the penalty for damaging the property intentionally?",
+      "expected_clause_numbers": [],
+      "expected_answer_points": [
+        "The agreement does not specify a precise penalty for intentional damage."
+      ],
+      "unsupported_claims": [
+        "An invented penalty amount."
+      ]
+    },
+    {
+      "id": 10,
+      "category": "multi_clause",
+      "question": "What must the tenant do when the agreement ends?",
+      "expected_clause_numbers": [16, 17],
+      "expected_answer_points": [
+        "Return vacant and peaceful possession.",
+        "Maintain the premises in the required condition.",
+        "Pay damages if the tenant does not vacate."
+      ],
+      "unsupported_claims": []
+    }
+  ]
+}
